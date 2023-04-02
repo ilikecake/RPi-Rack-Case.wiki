@@ -1,1 +1,5 @@
-Assembling the frame
+The frame should be assembled before the modules. It might work to assemble the device modules before doing the final frame assembly, but you will definitely want to do the frame assembly before the power module.
+
+### Step 1
+The power module is on the right hand side of the case as viewed from the front. Start with the power module frame and the right rack ear. One at a time, insert the nut into the pocket in the power module frame and install the FHMS from the ear side. The nut and the head of the FHMS should not stick out past the plastic.
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Power_module_ear1.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Power_module_ear1.JPG)  [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Power_module_ear2.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Power_module_ear2.JPG)
