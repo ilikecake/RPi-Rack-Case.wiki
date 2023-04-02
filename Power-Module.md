@@ -44,6 +44,10 @@ After the parts are positioned, screw the front cover to the power module frame 
 
 [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/power%20module/Step3-Front_cover_install.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/power%20module/Step3-Front_cover_install.JPG)
 
+After the front cover is installed, verify that the wires can be routed away from the AC/DC converter and plug the AC connector to the board. Push the connector down until it clicks into place.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/power%20module/Step3-HV_plug.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/power%20module/Step3-HV_plug.JPG)
+
 ### Attach the DC output to the terminal block
 
 ### Install the fan
