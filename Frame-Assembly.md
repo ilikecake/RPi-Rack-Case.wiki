@@ -30,3 +30,19 @@ Do this for both screws to attach the power module to the first device module.
 ### Step 3. Device modules and left rack ear.
 
 The rest of the device modules and the left rack ear can be installed without any wiring. For each module and the rack ear, one at a time, set the new module in place
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Module_fitup1.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Module_fitup1.JPG)  [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Module_fitup2.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Module_fitup2.JPG)
+
+It is easiest to set the assembly down with the front facing up. Set the new module into place and one at a time, install the nut into the pocket in the current assembly.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Install_nut.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Install_nut.JPG.JPG)
+
+Slide the allen wrench in from the hole in the far side of the new module, place the FHMS on the end of the wrench, and screw it into the nut. Hold the nut with a finger as you do this to keep it from falling out of the pocket.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Install_screw1.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Install_screw1.JPG)  [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Install_screw2.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Install_screw2.JPG)
+
+screw both screws loosely at first. Before tightening the screws, flip the assembly over and make sure the front face of the modules align right as you tighten the screws. Don't go crazy tightening these, just make them snug.
+
+Repeat this process for the remaining modules and the left rack ear.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/frame/Step3-Final_assembly.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/frame/Step3-Final_assembly.JPG)
