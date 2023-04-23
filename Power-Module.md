@@ -86,7 +86,7 @@ Connect the DC output wires and the fan wires to the other side of the screw ter
 
 [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/power%20module/Step6-12V_wire.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/power%20module/Step6-12V_wire.JPG)
 
-Note that the convention for fan wire color appears to be different, for the fans I used, the red wire is 12V and black is ground. The yellow wire is the RPM output signal, and is not used.
+Note that the convention for fan wire color appears to be different. For the fans I used, the red wire is 12V and black is ground. The yellow wire is the RPM output signal, and is not used.
 
 Match up the power and ground wires on the screw terminal and make sure everything is tight. I put the fan ring terminals underneath the output wire ring terminals, but either way will work as long as everything has good electrical contact.
 
