@@ -12,7 +12,7 @@ Connectors
 * Connector, 3pin
 * Connector, 2pin
 
-Power Module
+### Power Module
 | Wire Name | Description | Wire Length | End 1 | End 2 | Wire Gage | QTY |
 | --- | --- | --- | --- | --- | --- | --- |
 | AC Inlet Hot Wire | <img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-AC_inlet_hot.JPG" height="100"> | 6.75 in | Spade Terminal, .25" | Spade Terminal, .187" | 18 | 1 |
@@ -22,14 +22,10 @@ Power Module
 | Fan | <img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-pwr_fan.JPG" height="100"> | 3 in | Fan | Ring Terminal, flat (2X) | - | 1 |
 | DC Transfer Wires, Long | <img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-DC_transfer_1.JPG" height="100"> | 6.5 in | Ring Terminal, Crimp | Ring Terminal, Crimp | 18 | Yellow: 1X<br>Black: 1X |
 
-Device modules
+### Device modules
 | Wire Name | Description | Wire Length | End 1 | End 2 | Wire Gage | QTY | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| DC Transfer Wires, Short | <img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-DC_transfer_2.JPG" height="100"> | 5 in | Ring Terminal, Crimp | Ring Terminal, Crimp | 18 | Yellow: 2X<br>Black: 2X | - |
-| Switch | <img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-device_switch.JPG" height="100"> | 2 in | Switch | Ring Terminal, Crimp | 24 | 3 | Make sure to match the colors to the NO and C connectors. There should be no continuity between the two wires when the switch is open. |
+| DC Transfer Wires, Short | [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-DC_transfer_2.JPG" height="50">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/wires/Wires-DC_transfer_2.JPG) | 5 in | Ring Terminal, Crimp | Ring Terminal, Crimp | 18 | Yellow: 2X<br>Black: 2X | - |
+| Switch | [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-device_switch.JPG" height="50">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/wires/Wires-device_switch.JPG) | 2 in | Switch | Ring Terminal, Crimp | 24 | 3 | Make sure to match the colors to the NO and C connectors. There should be no continuity between the two wires when the switch is open. |
 | DC Plug | [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-DC_plug.JPG" height="50">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/wires/Wires-DC_plug.JPG) | 2 in | DC plug | Ring Terminal, Crimp | 24 | 3 | Make sure to match the colors to the proper locations on the the DC plug. The yellow should be the center. You will also want to trim the metal bits on the back side of the connector closely after the holes. If this piece is too long, it won't fit in the back of the case. |
-
-* DC Transfer Wires - 2 sets
-* Switch - 3X
-* DC Plug - 3X
-* Fan - 3X
+| Fan | [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/wires/Wires-dev_fan.JPG" height="50">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/wires/Wires-dev_fan.JPG) | 2 in | Fan | Ring Terminal, Crimp | - | 3 | Make sure to verify the wire colors. You want terminals on the power (generally red or yellow) and ground (generally black). The pictured fan also has green (tachometer) and blue (PWM). The other wires are unused. |
