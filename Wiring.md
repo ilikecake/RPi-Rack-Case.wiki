@@ -8,12 +8,17 @@ You will need a few sizes of wire. I used 18 gage wire for the high voltage and 
 * 24 gage wire in yellow, black, and some third color (I used blue)
 
 ### Connectors
-* Spade terminals, .25"
-* Spade terminals, .18"
-* Ring Terminals, #4, flat
-* [Ring Terminals, #4, crimp](https://www.digikey.com/en/products/detail/molex/0190440064/3185521)
-* Connector, 3pin
-* [Connector, 2pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-2M/9924200)
+| Connector | Quantity |
+| --- | --- |
+| [Spade terminals, .25"](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/42743-1/288392) | - |
+| [Spade terminals, .18"](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/63347-1/2284470) | - |
+| [Ring Terminals, #4, flat](https://www.digikey.com/en/products/detail/keystone-electronics/7325/316694) | - |
+| [Ring Terminals, #4, crimp](https://www.digikey.com/en/products/detail/molex/0190440064/3185521) | - |
+| [Connector, 3pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-3M/9385575) | - |
+| [Connector, 2pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-2M/9924200) | - |
+| [JST-VH Crimp Contacts](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SVH-21GH-P1-1/1851257) | - |
+
+The JST VH connectors are sometimes out-of-stock. There are other compatible connectors you can use like the [TE 'Economy Power'](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1-1123722-3/686667) connectors.
 
 ### Power Module
 | Wire Name | Description | Wire Length | End 1 | End 2 | Wire Gage | QTY | Notes |
