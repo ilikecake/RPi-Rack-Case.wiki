@@ -1,5 +1,9 @@
 Wires to make before assembly.
 
+Wire
+* 18 gage wire in yellow and black
+* 24 gage wire in yellow, black, and some third color (I used blue)
+
 Power Module
 * AC inlet cable - 1X
 * DC output cable - 1X
