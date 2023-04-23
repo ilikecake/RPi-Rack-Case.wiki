@@ -38,7 +38,7 @@ The switch and light pipe both press in from the front side of the front cover a
 
 Place the front cover close to its final position and attach the two black wires to the switch. It does not really matter which wire goes to which terminal. Take care at this step to make sure the wires are routed so that they can be separated from the AC/DC converter. You will note in the below image that I routed the hot (black) wire behind the safety ground (green).
 
-[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/power%20module/Step3-Front_cover_wiring.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/power%20module/Step3-Front_cover_wiring.JPG.JPG)
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/power%20module/Step3-Front_cover_wiring.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/power%20module/Step3-Front_cover_wiring.JPG)
 
 After the parts are positioned, screw the front cover to the power module frame with four self tapping pan screws. (#4 size, .5" Length)
 
