@@ -102,7 +102,7 @@ Switch on the power switch. At this point, the LED on the output side of the AC/
 
 If the device does not operate as expected, stop and figure out why before continuing.
 
-Note: I generally wear safety glasses when applying first power to a high voltage circuit like this. This is a pretty simple circuit, so the likelihood of anything bad happening is pretty low. If you want, you can apply first power on a circuit that is protected with a GFI device. This _should_ interrupt power before anything too bad happens if you happen to inadvertently touch the device during operation. Don't take that as an excuse to be lax on safety.
+Note: I generally wear safety glasses when applying first power to a high voltage circuit like this. This is a pretty simple circuit, so the likelihood of anything bad happening is pretty low. If you want, you can apply first power on a circuit that is protected with a [GFCI device](https://en.wikipedia.org/wiki/Residual-current_device). This _should_ interrupt power before anything too bad happens if you happen to inadvertently touch the device during operation. Don't take that as an excuse to be lax on safety.
 
 ### Step 8. Install the cover
 
