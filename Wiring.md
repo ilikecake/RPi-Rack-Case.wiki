@@ -1,16 +1,19 @@
-Wires to make before assembly.
+Wiring can be a deceptively difficult part of projects. Before starting assembly, make the various wire harnesses as shown below. In general, the length of the wires is not super critical. That being said, try to get close to what is shown below. Too much wire and you won't be able to find a place to stuff it, too little and things won't fit.
 
-Wire
+For most of the wires, I used heatshrink to cover exposed metal. This is more critical on the high voltage wires, but good general practice for all wires.
+
+### Wire
+You will need a few sizes of wire. I used 18 gage wire for the high voltage and DC transfer wires. I used smaller 24 gage wires for the DC power to the individual device modules. You will want a few different colors of wire.
 * 18 gage wire in white, black, and green.
 * 24 gage wire in yellow, black, and some third color (I used blue)
 
-Connectors
+### Connectors
 * Spade terminals, .25"
 * Spade terminals, .18"
 * Ring Terminals, #4, flat
-* Ring Terminals, #4, crimp
+* [Ring Terminals, #4, crimp](https://www.digikey.com/en/products/detail/molex/0190440064/3185521)
 * Connector, 3pin
-* Connector, 2pin
+* [Connector, 2pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-2M/9924200)
 
 ### Power Module
 | Wire Name | Description | Wire Length | End 1 | End 2 | Wire Gage | QTY | Notes |
