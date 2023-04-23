@@ -1,7 +1,7 @@
 Wires to make before assembly.
 
 Wire
-* 18 gage wire in yellow and black
+* 18 gage wire in white, black, and green.
 * 24 gage wire in yellow, black, and some third color (I used blue)
 
 Power Module
