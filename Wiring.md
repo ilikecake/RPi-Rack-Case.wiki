@@ -7,6 +7,7 @@ Wire
 Power Module
 * AC Inlet hot wire - 1X
 * AC inlet switch cable - 1X
+* AC inlet earth wire - 1X
 * DC output cable - 1X
 * Fan - 1X
 * DC Connector Cable - 1X
