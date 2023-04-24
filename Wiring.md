@@ -2,6 +2,8 @@ Wiring can be a deceptively difficult part of projects. Before starting assembly
 
 For most of the wires, I used heatshrink to cover exposed metal. This is more critical on the high voltage wires, but good general practice for all wires.
 
+You don't technically need a crimp tool, but it will help a lot with getting the crimps right. If you don't have one, [this one](https://www.digikey.com/en/products/detail/molex/0638111000/243789) is pretty decent.
+
 ### Wire
 You will need a few sizes of wire. I used 18 gage wire for the high voltage and DC transfer wires. I used smaller 24 gage wires for the DC power to the individual device modules. You will want a few different colors of wire.
 * 18 gage wire in white, black, and green.
