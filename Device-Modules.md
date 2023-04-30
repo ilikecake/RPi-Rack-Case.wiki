@@ -1,4 +1,4 @@
-asdf
+The assembly of the device modules is largely the same for all three modules. Start with the module cloest to the power module and work over to the farthest.
 
 ### Step 1. Attach DC Plug
 
@@ -25,6 +25,9 @@ Use two #2-56 nuts to secure the switch in place. Before tightening the nuts, gi
 Arrange and screw down the transfer wires. Looking at the back of the case, wires from the left are from the previous module and wires to the right are going to the next module.
 
 Attach the black ground wire from the left to the top left most screw. Place a jumper plate between the terminal and the threaded insert.
+Attach the yellow wire from the left to the screw terminal in the middle.
+Make sure that the two transfer wires from the left sit flat along the top of the case where they go over the fan cutout.
+Not required at this point, but you can also attach the transfer wires to the next module (to the right). You will want to make sure that the wires sit flat above the fan and any extra wire length is contained inside the wirebox near the connector.
 
 ### Attach Fan
 
