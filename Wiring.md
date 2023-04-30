@@ -6,7 +6,7 @@ You don't technically need a crimp tool, but it will help a lot with getting the
 
 ### Wire
 You will need a few sizes of wire. I used 18 gage wire for the high voltage and DC transfer wires. I used smaller 24 gage wires for the DC power to the individual device modules. You will want a few different colors of wire.
-* 18 gage wire in white, black, and green.
+* 18 gage wire in white, black, yellow, and green.
 * 24 gage wire in yellow, black, and some third color (I used blue)
 
 ### Connectors
