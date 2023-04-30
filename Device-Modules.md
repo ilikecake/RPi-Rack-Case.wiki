@@ -54,4 +54,32 @@ Set the fan into the cutout, making sure the cushion remains in place. Set the f
 
 [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/device%20module/Step4-Fan_screwdown.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/device%20module/Step4-Fan_screwdown.JPG)
 
-### Secure Wires
+### Step 5. Secure Wires
+
+Make the final wire connections. Once all of the wires are on the screw, tighten the screws.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/device%20module/Step5-Final_wiring.JPG" height="200">](https://raw.githubusercontent.com/ilikecake/RPi-Rack-Case/main/assembly/device%20module/Step5-Final_wiring.JPG)
+
+Terminal 1 (ground):
+* Jumper plate on the bottom
+* Ground (black wire) from the previous module
+* Ground (black wire) to the fan
+
+Terminal 2 (ground):
+* Jumper plate on the bottom
+* Ground (black wire) to the next module
+* Ground (black wire) to the DC plug
+
+Terminal 3 (12V):
+* 12V (yellow wire) from the previous module
+* 12V (yellow wire) to the next module
+* 12V (yellow wire) to the switch
+
+Terminal 4 (switched 12V):
+* Switched 12V (blue wire) from switch
+* Fan power wire (red or yellow)
+* Switched 12V (blue wire) to DC plug
+
+### Step 6. Test it
+
+You can wait until you have all the modules installed before you do this. Turn on the power module. The fans on the device modules should not turn on. Reach in and press the switch lever. The fan on that module should start spinning when the switch is pressed.
