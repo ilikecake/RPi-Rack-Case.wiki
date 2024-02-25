@@ -7,5 +7,7 @@
   * [[Frame Assembly|Frame-Assembly]]
   * [[Power Module|Power-Module]]
   * [[Device Modules|Device Modules]]
+  * [[Device Sleds|Device Sleds]]
     * [[RPi Sled|RPi-Sled]]
+    * [[LM2596 Mod|LM2596 Mod]]
 * [[Customization|Customization]]
