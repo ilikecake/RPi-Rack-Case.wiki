@@ -7,5 +7,5 @@
   * [[Frame Assembly|Frame-Assembly]]
   * [[Power Module|Power-Module]]
   * [[Device Modules|Device Modules]]
-  * [[RPi Sled|RPi-Sled]]
+    * [[RPi Sled|RPi-Sled]]
 * [[Customization|Customization]]
