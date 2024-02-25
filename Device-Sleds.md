@@ -1,0 +1,1 @@
+Devices are mounted to 'sleds' that can slide into the device modules. When a sled is fully inserted, the limit switch is triggered and 12V power is supplied to the module and the fan turns on. There are a lot of options for what goes in here. My main plan was for Raspberry Pi computers.
