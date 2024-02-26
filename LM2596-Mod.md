@@ -1,0 +1,1 @@
+How to modify the LM2596 voltage regulator for fixed voltage operation
