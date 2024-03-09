@@ -20,7 +20,7 @@ With the wires attached, slide the power entry module into the back of the power
 
 Note that the power entry module can fit in two orientations in the case. Either is okay, but I found the shown orientation worked better for cable routing.
 
-<Fuses?>
+At this step, you can install the fuse into the power entry module. I used a 1A fuse, which should blow at ~120W, way more than the 35W max output of the AC/DC supply.
 
 ### Step 2. Install AC/DC power supply.
 
