@@ -4,7 +4,7 @@ I will not go into too much detail on the specific details of printing, but in g
 
 ## Case
 
-The case contains the power supply and has slots for three devices. You will want to print all of the parts below.
+The case contains the power supply and has slots for three devices. You will want to print all of the parts below. You can get all of these parts [here](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Case_Parts.zip).
 
 | Part File Name | Quantity | Support Required? | Embedded Nuts? |
 | --- | --- | --- | --- |
