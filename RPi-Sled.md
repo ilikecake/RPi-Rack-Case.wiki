@@ -2,7 +2,7 @@ How to assembly the RPi sleds
 
 ## Wire the regulator module.
 
-Before starting this, I suggest modifying the regulators to output a fixed 5.1V. See here for details.
+Before starting this, I suggest modifying the regulators to output a fixed 5.1V. See [[here|LM2596 Mod]] for details.
 
 ### Attach the DC jack to the regulator module input.
 
