@@ -29,6 +29,19 @@ Use this to close off a unused device port. Print the parts in the orientation b
 
 [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-blank-sled-print.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-blank-sled-print.JPG)
 
+### RPi Sleds
+
+Since the various versions of the Raspberry Pi has moved the port around, there are different front panels for the different versions of the Pi. The handles and sled base are the same. Shown below is the print for a Raspberry Pi 3 sled. There is also a model for a Pi 4 sled. I haven't tried with other versions of the Pi.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi3-sled-print.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi3-sled-print.JPG)
+
+These parts must be printed without support. The RPi sleds have embedded nuts. This means that you have to pause the print and put hex nuts into the four hex sockets before telling the printer to resume. The printer should pause .1" (2.54mm) off the build plate to allow you to install the nuts. The way to make this happen will depend on the slicer you are using, so refer to the documentation for your chosen slicer for details.
+
+Pause the print at the layer shown below to install nuts:
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi-sled-pause.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi-sled-pause.JPG)
+
+
 
 
 ### Case
