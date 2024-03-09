@@ -59,9 +59,7 @@ Screws to hold wire covers to case
 | LM2596 DC/DC Modules | 3 | [LM2596 Buck Converter](https://www.amazon.com/LM2596-Converter-3-0-40V-1-5-35V-Supply/dp/B08NV3JCBC/?th=1) | Device modules |
 | Fan Cushion, 40mm | 4 | [Essentra FGA-40](https://www.digikey.com/en/products/detail/essentra-components/FGA-40/3811938) | Power Module, Device Modules |
 
-
-
 # Connectors
 
-* Right angle USB wire, type micro-B
-* Right angle USB wire, type C
+* [Right angle USB wire, type micro-B](https://www.amazon.com/gp/product/B01N5OOYE1/)
+* [Right angle USB wire, type C](https://www.amazon.com/gp/product/B07PHQ2917/)
