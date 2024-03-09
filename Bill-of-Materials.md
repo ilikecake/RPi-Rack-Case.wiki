@@ -37,6 +37,7 @@ You will need three sleds. Different devices require different sled designs. In 
 | PHMS, M2.5, 5mm Length | 18 | [92000A103](https://www.mcmaster.com/92000A103/) | RPi Module |
 | Hex Nut, #4-40 | 3 | [91841A005](https://www.mcmaster.com/91841A005/) | Module to case |
 | Thumb Screw, #4-40, 3/8" Length | 3 | [99607A106](https://www.mcmaster.com/99607A106/) | Module to case |
+| Heat Set Insert, #4-40 | 17 | [93365A120](https://www.mcmaster.com/93365A120/) | Power Module, Device Modules |
 
 Screws to hold wire covers to case
 
