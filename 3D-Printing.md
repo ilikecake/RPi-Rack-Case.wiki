@@ -20,3 +20,10 @@ You will need three sleds. Different devices require different sled designs. In 
 | Sled Base | 1 |
 | Sled Front Panel | 1 |
 | Handle | 2 |
+
+##Post Processing
+
+Most of the parts will not require any special post processing, other than general cleanup and removal of supports. A few parts will require a few extra steps before they can be used.
+
+Power Module
+Install 8 heat set inserts into the indicated 
