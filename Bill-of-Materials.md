@@ -38,10 +38,20 @@ You will need three sleds. Different devices require different sled designs. In 
 | Hex Nut, #4-40 | 3 | [91841A005](https://www.mcmaster.com/91841A005/) | Module to case |
 | Thumb Screw, #4-40, 3/8" Length | 3 | [99607A106](https://www.mcmaster.com/99607A106/) | Module to case |
 
+Screws to hold wire covers to case
+
+
 # Electrical Devices
+
+| Part Name | Quantity | Part Number | Where Used |
+| --- | --- | --- | --- |
+| Terminal Block Plate | 5 | [Weidmüller 0130600000](https://www.digikey.com/en/products/detail/weidm%C3%BCller/0130600000/493048) | Power Module, Device Modules |
+| DC Jack, Male | 3 | [Switchcraft 760](https://www.digikey.com/en/products/detail/switchcraft-inc/760/109416) | Device Modules |
+| Limit Switch | 3 | [E-Switch MS0850503F010S1A](https://www.digikey.com/en/products/detail/e-switch/MS0850503F010S1A/1628281) | Device Modules |
 
 * Ac/DC Module
 * Power Entry Module
+* Fuse
 * Switch
 * Light Pipe
 * Fans
