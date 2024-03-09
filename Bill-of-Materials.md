@@ -57,7 +57,7 @@ Screws to hold wire covers to case
 | Light Pipe, .625" Length | 1 | [VCC LFC063CTP](https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFC063CTP/5156891) | Power Module |
 | Fan, 40mm Square, 10mm Thick | 4 | [Noctua NF-A4x10 FLX](https://www.amazon.com/Noctua-Cooling-Blades-Bearing-NF-A4x10/dp/B009NQLT0M) | Power Module, Device modules |
 | LM2596 DC/DC Modules | 3 | [LM2596 Buck Converter](https://www.amazon.com/LM2596-Converter-3-0-40V-1-5-35V-Supply/dp/B08NV3JCBC/?th=1) | Device modules |
-
+| Fan Cushion, 40mm | 4 | [Essentra FGA-40](https://www.digikey.com/en/products/detail/essentra-components/FGA-40/3811938) | Power Module, Device Modules |
 
 
 
