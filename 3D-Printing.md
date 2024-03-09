@@ -6,6 +6,21 @@ I will not go into too much detail on the specific details of printing, but in g
 
 The case contains the power supply and has slots for three devices. You will want to print all of the parts below.
 
+| Part File Name | Quantity | Support Required? | Embedded Nuts? |
+| --- | --- | --- | --- |
+| [Power Module Top Cover](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Power%20Module%20Top%20Cover.STL) | 1 | No | No |
+| [Power Module v2](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Power%20Module%20v2.STL) | 1 | Yes, From build plate only | No |
+| [Power Module Front Cover](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Power%20Module%20Front%20Cover.STL) | 1 | No | No |
+| [Rack Ear, Left](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Rack%20Ear%2C%20Left.STL) | 1 | No | No |
+| [Rack Ear, Right](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Rack%20Ear%2C%20Right.STL) | 1 | No | No |
+| [Device Module Case v2.1](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Device%20Module%20Case%20v2.1.STL) | 3 | Yes, From build plate only | No |
+| [Wire Cover](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Wire%20Cover.STL) | 3 | No | No |
+
+
+
+
+
+
 ### Power Module
 The power module case should have support (shown in red below) from the build plate to the fan surface only. The other parts do not require support.
 
