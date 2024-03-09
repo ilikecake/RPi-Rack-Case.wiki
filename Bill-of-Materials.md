@@ -47,20 +47,18 @@ Screws to hold wire covers to case
 | --- | --- | --- | --- |
 | Terminal Block Plate | 5 | [Weidmüller 0130600000](https://www.digikey.com/en/products/detail/weidm%C3%BCller/0130600000/493048) | Power Module, Device Modules |
 | DC Jack, Male | 3 | [Switchcraft 760](https://www.digikey.com/en/products/detail/switchcraft-inc/760/109416) | Device Modules |
+| DC Jack, Female | 3 | [Switchcraft 712A](https://www.digikey.com/en/products/detail/switchcraft-inc/712A/109407) | Device Sleds |
 | Limit Switch | 3 | [E-Switch MS0850503F010S1A](https://www.digikey.com/en/products/detail/e-switch/MS0850503F010S1A/1628281) | Device Modules |
+| Plastic Nut | 3 | [Essentra 0431224HJN](https://www.digikey.com/en/products/detail/essentra-components/0431224HJN/10243203) | Device Modules |
+| AC/DC Converter | 1 | [Mean Well EPS-35-12](https://www.digikey.com/en/products/detail/mean-well-usa-inc/EPS-35-12/7703162) | Power Module |
+| Power Switch | 1 | [E-Switch RA11131121](https://www.digikey.com/en/products/detail/e-switch/RA11131121/2720267) | Power Module |
+| AC Power Entry | 1 | [Schurter 6200.2300](https://www.digikey.com/en/products/detail/schurter-inc/6200-2300/569922) | Power Module |
+| Fuse, 1A, 5x20mm | 1 | [Bel Fuse 5HF 1-R](https://www.digikey.com/en/products/detail/bel-fuse-inc/5HF-1-R/1008970) | Power Module |
+| Light Pipe, .625" Length | 1 | [VCC LFC063CTP](https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFC063CTP/5156891) | Power Module |
+| Fan, 40mm Square, 10mm Thick | 4 | [Noctua NF-A4x10 FLX](https://www.amazon.com/Noctua-Cooling-Blades-Bearing-NF-A4x10/dp/B009NQLT0M) | Power Module, Device modules |
+| LM2596 DC/DC Modules | 3 | [LM2596 Buck Converter](https://www.amazon.com/LM2596-Converter-3-0-40V-1-5-35V-Supply/dp/B08NV3JCBC/?th=1) | Device modules |
 
-* Ac/DC Module
-* Power Entry Module
-* Fuse
-* Switch
-* Light Pipe
-* Fans
-* DC/DC modules
-* Plastic Nut - 3x
-* DC power entry, male - 3X
-* DC power entry, Female - 3X
-* Limit Switch - 3x
-* Terminal Block plate - 5X
+
 
 
 # Connectors
