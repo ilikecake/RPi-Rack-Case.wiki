@@ -8,6 +8,7 @@
   * [[Power Module|Power-Module]]
   * [[Device Modules|Device Modules]]
   * [[Device Sleds|Device Sleds]]
+    * [[Blank Sled|Blank-Sled]]
     * [[RPi Sled|RPi-Sled]]
     * [[LM2596 Mod|LM2596 Mod]]
 * [[Customization|Customization]]
