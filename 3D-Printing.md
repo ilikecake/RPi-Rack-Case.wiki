@@ -1,4 +1,6 @@
-The frame and device sleds are designed to be 3D printed. Since I don't have a print bed wide enough to print them all at once, I have split the print into smaller parts that should fit on most print beds. I will not go into too much detail on the specific details of printing. The parts are designed to be printed with minimal support, but in some cases support will be required. A few of the parts will also require embedded nuts. The STL files are exported aligned in the suggested orientation for printing.
+The frame and device sleds are designed to be 3D printed on reasonably sized FDM printers. The minimum build volume you will need is 4.5 X 2 X 5.25 inches. Most printers these days are larger than this and will let you print multiple parts on the build plate.
+
+I will not go into too much detail on the specific details of printing, but in general they do not require anything too complex. I used standard PLA for these parts. The parts are designed to be printed with minimal support, but in some cases support will be required. A few of the parts will also require embedded nuts. The STL files are exported aligned in the suggested orientation for printing.
 
 ## Case
 
