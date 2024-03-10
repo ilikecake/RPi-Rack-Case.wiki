@@ -2,7 +2,7 @@ In addition to the 3D printed parts, you will need various electrical parts and 
 
 # Fasteners
 
-| Part Name | Quantity | McMaster P/N | Where Used |
+| Part Name | Quantity | P/N | Where Used |
 | --- | --- | --- | --- |
 | FHMS, 1/4-20, .5" Length | 10 | [92210A537](https://www.mcmaster.com/92210A537/) | Module to module, module to rack ears |
 | Hex Nut, 1/4-20, Thin | 10 | [91847A029](https://www.mcmaster.com/91847A029/) | Module to module, module to rack ears |
