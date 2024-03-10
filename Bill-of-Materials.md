@@ -1,25 +1,6 @@
 # 3D printed Parts
 
-### Case
-| Part Name | Quantity | Support Required? | Embedded Nuts? |
-| --- | --- | --- | --- |
-| Device Module Case | 3 | Yes | No |
-| Wire Cover | 3 | No | No |
-| Power Module Case | 1 | Yes | No |
-| Rack Ear Left | 1 | No | No |
-| Rack Ear Right | 1 | No | No |
-
-### Sled
-You will need three sleds. Different devices require different sled designs. In general, each sled will require
-* Base
-* Front Panel
-* Handles (2x)
-
-| Part Name | Quantity |
-| --- | --- |
-| Sled Base | 1 |
-| Sled Front Panel | 1 |
-| Handle | 2 |
+See the section on 3D printing for a list of parts to print.
 
 # Fasteners
 
