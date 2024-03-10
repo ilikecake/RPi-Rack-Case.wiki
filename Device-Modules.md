@@ -80,6 +80,12 @@ Terminal 4 (switched 12V):
 * Fan power wire (red or yellow)
 * Switched 12V (blue wire) to DC plug
 
-### Step 6. Test it
+### Step 6. Install nuts for thumb screws
+
+Slot a nut into the top of each of the modules as shown. The fit is loose, so if you turn the case over, the nuts will probably fall out.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/device%20module/Step6-thumb_screw_nut.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/device%20module/Step6-thumb_screw_nut.JPG)
+
+### Step 7. Test it
 
 You can wait until you have all the modules installed before you do this. Turn on the power module. The fans on the device modules should not turn on. Reach in and press the switch lever. The fan on that module should start spinning when the switch is pressed.
