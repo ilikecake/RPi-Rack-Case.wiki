@@ -10,5 +10,6 @@
   * [[Device Sleds|Device Sleds]]
     * [[Blank Sled|Blank-Sled]]
     * [[RPi Sled|RPi-Sled]]
+  * [[Final Assembly|Final-assembly]]
 * [[Customization|Customization]]
   * [[LM2596 Mod|LM2596 Mod]]
