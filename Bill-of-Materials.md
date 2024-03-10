@@ -1,6 +1,4 @@
-# 3D printed Parts
-
-See the section on 3D printing for a list of parts to print.
+In addition to the 3D printed parts, you will need various electrical parts and fasteners. I have included links to suggested places to purchase the parts, but feel free to find alternate sources if you have them.
 
 # Fasteners
 
