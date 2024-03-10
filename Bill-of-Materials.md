@@ -5,17 +5,17 @@ In addition to the 3D printed parts, you will need various electrical parts and 
 | Part Name | Quantity | P/N | Where Used |
 | --- | --- | --- | --- |
 | FHMS, 1/4-20, .5" Length | 10 | [92210A537](https://www.mcmaster.com/92210A537/) | Module to module, module to rack ears |
-| Hex Nut, 1/4-20, Thin | 10 | [91847A029](https://www.mcmaster.com/91847A029/) | Module to module, module to rack ears |
-| FH Self Tapping Screw, #4 Size, 3/8" Length | 6 | [90485A160](https://www.mcmaster.com/90485A160/) | AC Power entry to power module, Power module cover |
-| PHMS, #4-40, .25" Length | 20 | [91772A106](https://www.mcmaster.com/91772A106/) | AC/DC module to case, Terminal Blocks |
-| PH Self Tapping Screw, #4 Size, .5" Length | 16 | [96001A210](https://www.mcmaster.com/96001A210/) | Power module to front panel |
-| Fan Guard, 40mm | 4 | [19155K119](https://www.mcmaster.com/19155K119/) | Fan exhaust |
-| FH Self Tapping Screw, #6 size, .75" Length | 16 | [90485A240](https://www.mcmaster.com/90485A240/) | Fan guard to case |
 | FHMS, #2-56, 7/16" Length | 6 | [91771A080](https://www.mcmaster.com/91771A080/) | Limit switch to case |
+| PHMS, M2.5, 5mm Length | 18 | [92000A103](https://www.mcmaster.com/92000A103/) | RPi Module |
+| PHMS, #4-40, .25" Length | 20 | [91772A106](https://www.mcmaster.com/91772A106/) | AC/DC module to case, Terminal Blocks |
+| FH Self Tapping Screw, #4 Size, 3/8" Length | 6 | [90485A160](https://www.mcmaster.com/90485A160/) | AC Power entry to power module, Power module cover |
+| FH Self Tapping Screw, #6 size, .75" Length | 16 | [90485A240](https://www.mcmaster.com/90485A240/) | Fan guard to case |
+| PH Self Tapping Screw, #4 Size, .5" Length | 16 | [96001A210](https://www.mcmaster.com/96001A210/) | Power module to front panel |
 | Hex Nut, #2-56 | 6 | [91841A003](https://www.mcmaster.com/91841A003/) | Limit switch to case |
 | Hex Nut, M2.5 | 18 | [91828A113](https://www.mcmaster.com/91828A113/) | RPi Module |
-| PHMS, M2.5, 5mm Length | 18 | [92000A103](https://www.mcmaster.com/92000A103/) | RPi Module |
 | Hex Nut, #4-40 | 3 | [91841A005](https://www.mcmaster.com/91841A005/) | Module to case |
+| Hex Nut, 1/4-20, Thin | 10 | [91847A029](https://www.mcmaster.com/91847A029/) | Module to module, module to rack ears |
+| Fan Guard, 40mm | 4 | [19155K119](https://www.mcmaster.com/19155K119/) | Fan exhaust |
 | Thumb Screw, #4-40, 3/8" Length | 3 | [99607A106](https://www.mcmaster.com/99607A106/) | Module to case |
 | Heat Set Insert, #4-40 | 20 | [93365A120](https://www.mcmaster.com/93365A120/) | Power Module, Device Modules |
 
@@ -41,6 +41,17 @@ Screws to hold wire covers to case
 | Fan Cushion, 40mm | 4 | [Essentra FGA-40](https://www.digikey.com/en/products/detail/essentra-components/FGA-40/3811938) | Power Module, Device Modules |
 
 # Connectors
+
+| Connector | Quantity |
+| --- | --- |
+| [Spade terminals, .25"](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/42743-1/288392) | 3 |
+| [Spade terminals, .18"](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/63347-1/2284470) | 2 |
+| [Ring Terminals, #4, flat](https://www.digikey.com/en/products/detail/keystone-electronics/7325/316694) | 1 |
+| [Ring Terminals, #4, crimp](https://www.digikey.com/en/products/detail/molex/0190440064/3185521) | 34 |
+| [Connector, 3pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-3M/9385575) | 1 |
+| [Connector, 2pin](https://www.digikey.com/en/products/detail/jst-sales-america-inc/VHR-2M/9924200) | 1 |
+| [JST-VH Crimp Contacts](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SVH-21GH-P1-1/1851257) | 4 |
+
 
 * [Right angle USB wire, type micro-B](https://www.amazon.com/gp/product/B01N5OOYE1/)
 * [Right angle USB wire, type C](https://www.amazon.com/gp/product/B07PHQ2917/)
