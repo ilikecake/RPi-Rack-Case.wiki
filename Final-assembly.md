@@ -1,0 +1,1 @@
+With the case and the sleds assembled, you should be able to slide the sleds into the case. When the sled is fully inserted, the DC plug will engage and power will be switched on to the module. The fan should also start to spin. Secure the sled to the case with the thumb screws.
