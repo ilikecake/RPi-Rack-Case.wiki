@@ -40,9 +40,14 @@ You will need three device module cases for a standard width rack. Print these i
 
 The device sleds hold the actual devices you are powering. In my case, they are Raspberry Pi computers. Print whichever of these suits your applications.
 
-| Part File Name | Blank | Support Required? | Embedded Nuts? |
+| Part File Name | [Blank](https://github.com/ilikecake/RPi-Rack-Case/raw/main/3D%20models/blank_sled.zip) | [RPi 3](https://github.com/ilikecake/RPi-Rack-Case/raw/main/3D%20models/RPi3_sled.zip) | [RPi 4](https://github.com/ilikecake/RPi-Rack-Case/raw/main/3D%20models/RPi4_sled.zip) |
 | --- | --- | --- | --- |
-
+| [Front Panel, Blank](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Front%20Panel%2C%20Blank.STL) | 1| 0 | 0 |
+| [Front Panel, RPi 3 Sled, V2](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Front%20Panel%2C%20RPi%203%20Sled%2C%20V2.STL) | 0 | 1 | 0 |
+| [Front Panel, RPi 4 Sled, V2](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Front%20Panel%2C%20RPi%204%20Sled%2C%20V2.STL) | 0 | 0 | 1 |
+| [Sled Base, Blank Front](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Sled%20Base%2C%20Blank%20Front.STL) | 1 | 0 | 0 |
+| [Sled Base, RPi, V2](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Sled%20Base%2C%20RPi%2C%20V2.STL) | 0 | 1 | 1 |
+| [Sled Handle V2](https://github.com/ilikecake/RPi-Rack-Case/blob/main/3D%20models/Sled%20Handle%20V2.STL) | 2 | 2 | 2 |
 
 ### Blank Sled
 
