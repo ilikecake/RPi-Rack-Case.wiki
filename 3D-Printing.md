@@ -40,6 +40,10 @@ You will need three device module cases for a standard width rack. Print these i
 
 The device sleds hold the actual devices you are powering. In my case, they are Raspberry Pi computers. Print whichever of these suits your applications.
 
+| Part File Name | Blank | Support Required? | Embedded Nuts? |
+| --- | --- | --- | --- |
+
+
 ### Blank Sled
 
 Use this to close off a unused device port. Print the parts in the orientation below.
