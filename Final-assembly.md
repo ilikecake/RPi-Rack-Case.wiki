@@ -1,1 +1,3 @@
 With the case and the sleds assembled, you should be able to slide the sleds into the case. When the sled is fully inserted, the DC plug will engage and power will be switched on to the module. The fan should also start to spin. Secure the sled to the case with the thumb screws.
+
+[<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/final%20assembly/final_assembly_thumb_screw.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/final%20assembly/final_assembly_thumb_screw.JPG)
