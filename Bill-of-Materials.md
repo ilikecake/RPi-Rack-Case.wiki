@@ -11,6 +11,7 @@ In addition to the 3D printed parts, you will need various electrical parts and 
 | FH Self Tapping Screw, #4 Size, 3/8" Length | 6 | [90485A160](https://www.mcmaster.com/90485A160/) | AC Power entry to power module, Power module cover |
 | FH Self Tapping Screw, #6 size, .75" Length | 16 | [90485A240](https://www.mcmaster.com/90485A240/) | Fan guard to case |
 | PH Self Tapping Screw, #4 Size, .5" Length | 16 | [96001A210](https://www.mcmaster.com/96001A210/) | Power module to front panel |
+| PH Self Tapping Screw, #2 Size, .25" Length | 6 | [99461A715](https://www.mcmaster.com/99461A715/) | Device module case |
 | Hex Nut, #2-56 | 6 | [91841A003](https://www.mcmaster.com/91841A003/) | Limit switch to case |
 | Hex Nut, M2.5 | 18 | [91828A113](https://www.mcmaster.com/91828A113/) | RPi Module |
 | Hex Nut, #4-40 | 3 | [91841A005](https://www.mcmaster.com/91841A005/) | Module to case |
@@ -18,9 +19,6 @@ In addition to the 3D printed parts, you will need various electrical parts and 
 | Fan Guard, 40mm | 4 | [19155K119](https://www.mcmaster.com/19155K119/) | Fan exhaust |
 | Thumb Screw, #4-40, 3/8" Length | 3 | [99607A106](https://www.mcmaster.com/99607A106/) | Module to case |
 | Heat Set Insert, #4-40 | 20 | [93365A120](https://www.mcmaster.com/93365A120/) | Power Module, Device Modules |
-
-Screws to hold wire covers to case
-
 
 # Electrical Devices
 
