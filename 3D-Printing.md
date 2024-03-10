@@ -58,30 +58,6 @@ Pause the print at the layer shown below to install nuts:
 
 [<img src="https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi-sled-pause.JPG" height="300">](https://github.com/ilikecake/RPi-Rack-Case/blob/main/assembly/3dp/3dp-rpi-sled-pause.JPG)
 
-
-
-
-### Case
-| Part Name | Quantity | Support Required? | Embedded Nuts? |
-| --- | --- | --- | --- |
-| Device Module Case | 3 | Yes | No |
-| Wire Cover | 3 | No | No |
-| Power Module Case | 1 | Yes | No |
-| Rack Ear Left | 1 | No | No |
-| Rack Ear Right | 1 | No | No |
-
-### Sled
-You will need three sleds. Different devices require different sled designs. In general, each sled will require
-* Base
-* Front Panel
-* Handles (2x)
-
-| Part Name | Quantity |
-| --- | --- |
-| Sled Base | 1 |
-| Sled Front Panel | 1 |
-| Handle | 2 |
-
 ## Post Processing
 
 Most of the parts will not require any special post processing, other than general cleanup and removal of supports. A few parts will require a few extra steps before they can be used.
